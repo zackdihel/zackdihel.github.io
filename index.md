@@ -9,10 +9,7 @@ development economics and economic history.
 
 ## Projects
 - [Causal Inference: Education & Unemployment](projects/causal-inference.html)
-- <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
-  <img src="/images/fig1.jpg" alt="IV results chart" width="120">
-  <a href="projects/ADA-Development.html">Americans with Disability Act and quality of life, a Difference-in-Difference analysis(projects/ADA-Development.html)</a>
-</div>
+- [Americans with Disability Act and quality of life, a Difference-in-Difference analysis](projects/ADA-Development.html)
 - [Renewable Energy Maximization in New England, an optimization](projects/Renewable-Energy-Maximizing.html)
 
 ## Education
