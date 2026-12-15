@@ -23,6 +23,7 @@ development economics and economic history.
 
 ## Other writings, hobbies, interests, etc.
 - [Writing](writing/writing.html)
+- -[Music](music/music.html)
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/zacharydihel){:target="_blank"} · zackdihel@gmail.com
