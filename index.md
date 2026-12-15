@@ -13,9 +13,9 @@ development economics and economic history.
 - [Renewable Energy Maximization in New England, an optimization](projects/Renewable-Energy-Maximizing.html)
 
 ## Education
-- **Northeastern University**, MS Economics w/Data Science concentration
+- **Northeastern University**, MS Economics w/Data Science concentration (Fall 2026)
 - Selected coursework: Data analytics in Economics, Computational Finance, Applied Econometrics, Deterministic Operations Research{:style="font-size: 0.7em"}
-- **University of Pittsburgh**, BSBA Supply Chain Management, BSBA Marketing, Minor in Economics
+- **University of Pittsburgh**, BSBA Supply Chain Management, BSBA Marketing, Minor in Economics (Sprint 2020)
 
 ## Experience
 - **Logistics Analyst**, Pittsburgh Paints Co. (2025)
