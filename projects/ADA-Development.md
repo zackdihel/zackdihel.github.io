@@ -7,4 +7,4 @@ title: Americans with Disabilities Act, an analysis of quality of life
 
 enter project summary
 - [Code on GitHub](https://github.com/zackdihel/ADA_Development.git)
-- [Full report PDF](https://github.com/zackdihel/ADA_Development/DS5110_ADA_Report.pdf)
+- [Full report PDF](https://github.com/zackdihel/blob/main/ADA_Development/DS5110_ADA_Report.pdf)
