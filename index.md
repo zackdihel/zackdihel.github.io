@@ -14,7 +14,7 @@ development economics and economic history.
 
 ## Education
 - **Northeastern University**, MS Economics w/Data Science concentration (Fall 2026)
-- Selected coursework: Data analytics in Economics, Computational Finance, Applied Econometrics, Deterministic Operations Research{: style="font-size: 0.7em"}
+  - <small>Selected coursework: Data analytics in Economics, Computational Finance, Applied Econometrics, Deterministic Operations Research</small>
 - **University of Pittsburgh**, BSBA Supply Chain Management, BSBA Marketing, Minor in Economics (Spring 2020)
 
 ## Experience
