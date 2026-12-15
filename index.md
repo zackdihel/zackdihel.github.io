@@ -20,4 +20,4 @@ development economics and economic history.
 - [Writing](writing/writing.html)
 
 ## Contact
-[LinkedIn](https://linkedin.com/in/zacharydihel) · zackdihel@gmail.com
+[LinkedIn](https://linkedin.com/in/zacharydihel){:target="_blank"} · zackdihel@gmail.com
