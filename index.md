@@ -8,13 +8,13 @@ Recent graduate MS in Economics, specializing in quantitative analyses, economet
 development economics and economic history.
 
 ## Projects
--[Causal Inference: Education & Unemployment](projects/causal-inference.html)
--[Americans with Disability Act and quality of life, a Difference-in-Difference analysis](projects/ADA-Development.html)
--[Renewable Energy Maximization in New England, an optimization](projects/Renewable-Energy-Maximizing.html)
+- [Causal Inference: Education & Unemployment](projects/causal-inference.html)
+- [Americans with Disability Act and quality of life, a Difference-in-Difference analysis](projects/ADA-Development.html)
+- [Renewable Energy Maximization in New England, an optimization](projects/Renewable-Energy-Maximizing.html)
 
 ## Experience
--**Logistics Analyst**, Pittsburgh Paints Co. (2025)
--**Transportation Planner**, PPG Industries (2021-2025)
+- **Logistics Analyst**, Pittsburgh Paints Co. (2025)
+- **Transportation Planner**, PPG Industries (2021-2025)
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/zacharydihel) · zackdihel@gmail.com
