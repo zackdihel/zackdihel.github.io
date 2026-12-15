@@ -16,5 +16,8 @@ development economics and economic history.
 - **Logistics Analyst**, Pittsburgh Paints Co. (2025)
 - **Transportation Planner**, PPG Industries (2021-2025)
 
+## Other writings, hobbies, interests, etc.
+- [Writing](writing/writing.html)
+
 ## Contact
 [LinkedIn](https://linkedin.com/in/zacharydihel) · zackdihel@gmail.com
