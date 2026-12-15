@@ -12,6 +12,11 @@ development economics and economic history.
 - [Americans with Disability Act and quality of life, a Difference-in-Difference analysis](projects/ADA-Development.html)
 - [Renewable Energy Maximization in New England, an optimization](projects/Renewable-Energy-Maximizing.html)
 
+## Education
+- **Northeastern University**, MS Economics w/Data Science concentration
+- Selected coursework: Data analytics in Economics, Computational Finance, Applied Econometrics, Deterministic Operations Research{:style="font-size: 0.7em"}
+- **University of Pittsburgh**, BSBA Supply Chain Management, BSBA Marketing, Minor in Economics
+
 ## Experience
 - **Logistics Analyst**, Pittsburgh Paints Co. (2025)
 - **Transportation Planner**, PPG Industries (2021-2025)
